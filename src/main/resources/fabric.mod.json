@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "caseclient",
+  "version": "${version}",
+  "name": "CaseClient",
+  "description": "Pomocny klient: HUD (FPS, ping, IP serwera), makra nagraj/odtwórz i menu motywów.",
+  "authors": ["CaseClient"],
+  "license": "MIT",
+  "icon": "assets/caseclient/icon.png",
+  "environment": "client",
+  "entrypoints": { "client": ["pl.caseclient.CaseClient"] },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
